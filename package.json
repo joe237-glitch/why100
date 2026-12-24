@@ -1,0 +1,13 @@
+{
+  "name": "why100",
+  "version": "0.1.0",
+  "description": "Find the code that charges 100 times too much (or too little) in yen, CFA francs and other currencies without cents.",
+  "type": "module",
+  "bin": { "why100": "bin/why100.js" },
+  "exports": "./src/index.js",
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "keywords": ["payments", "stripe", "adyen", "paypal", "paystack", "currency", "zero-decimal", "minor-units", "jpy", "xof", "linter", "cli"],
+  "license": "MIT"
+}
